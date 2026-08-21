@@ -1,0 +1,4 @@
+# Alles met LF in de repo en LF bij het uitchecken, ongeacht het besturingssysteem.
+# Zonder dit levert een bewerking vanaf Windows een diff waarin het hele bestand veranderd lijkt,
+# en is de echte wijziging niet meer terug te vinden.
+* text=auto eol=lf
